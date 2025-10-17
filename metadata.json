@@ -1,0 +1,5 @@
+{
+  "name": "P2P Terminal Chat",
+  "description": "A terminal-themed chat application concept designed for offline, peer-to-peer communication simulations. It features a retro CMD/terminal aesthetic and simulates user authentication and a live chat environment.",
+  "requestFramePermissions": []
+}
